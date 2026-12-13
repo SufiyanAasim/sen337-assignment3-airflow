@@ -1,0 +1,20 @@
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+airflow_home/
+webserver_config.py
+simple_auth_manager_passwords.json.generated
+standalone_admin_password.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Output from the DAGs
+solar_data/
